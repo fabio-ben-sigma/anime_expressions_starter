@@ -1,0 +1,20 @@
+
+/* Set up colour palette and fonts using variables */
+
+:root {
+  --primary: #f3f6f4;
+  --onprimary:#4f4e4e;
+  --secondary: #471e2e;
+  --onsecondary:#ffffff;
+  --tertiary:#471e2e;
+  --ontertiary: #ffffff;
+  --page:#351622;
+  --onpage:#351622;
+  --detail: #351622;
+  --detail2: #471e2e;
+
+  --body-font: 1rem Montserrat, Montserrat;
+  --header-font: lighter 3rem 'Montserrat', cursive;
+  --title-font: lighter 2rem 'Montserrat', cursive;
+  --quote-font: lighter 1.5rem 'Montserrat', cursive;
+}
